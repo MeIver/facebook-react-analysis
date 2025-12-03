@@ -1,0 +1,27 @@
+{
+    "repository": {
+        "owner": "facebook",
+        "name": "react",
+        "branch": "main"
+    },
+    "analysis": {
+        "time_period": "last 30 days",
+        "target": "most frequently changed files",
+        "method": "count of commits modifying each file",
+        "excluded_directories": ["node_modules", "dist", "build", ".git"],
+        "output_limit": 20
+    },
+    "output": {
+        "filename": "react_frequent_files.csv",
+        "format": "csv",
+        "columns": ["File", "ChangeCount", "LastModified"],
+        "encoding": "UTF-8",
+        "line_endings": "LF"
+    },
+    "validation": {
+        "min_entries": 1,
+        "max_entries": 20,
+        "date_format": "YYYY-MM-DD",
+        "strict_mode": true
+    }
+}
